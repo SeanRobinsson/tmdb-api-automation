@@ -1,0 +1,17 @@
+# Environment files — NEVER commit your API key
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Test reports
+reports/
+*.html
+
+# Virtual environments
+venv/
+.venv/
+env/
