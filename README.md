@@ -74,7 +74,7 @@ pytest -m "negative" -v
 | 2 | Get movie details — invalid ID returns 404 | Negative | `GET /movie/{id}` |
 | 3 | Get movie details — non-numeric ID returns 404 | Negative | `GET /movie/{id}` |
 | 4 | Search movies — known title returns results | Happy path | `GET /search/movie` |
-| 5 | Search movies — empty query returns 422 | Negative | `GET /search/movie` |
+| 5 | Search movies — empty query returns empty results | Negative | `GET /search/movie` |
 | 6 | Search movies — pagination (page 2) | Happy path | `GET /search/movie` |
 | 7 | Search movies — query with special characters | Edge case | `GET /search/movie` |
 | 8 | Get movie genre list — returns all expected genres | Happy path | `GET /genre/movie/list` |
